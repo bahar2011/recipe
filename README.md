@@ -1,96 +1,96 @@
-# MeinApp - Rezept Finder mit Google Gemini AI
+# MeinApp - Recipe Finder with Google Gemini AI
 
-Eine moderne React-Anwendung zum Finden der besten Rezepte mit Hilfe von Google Gemini AI.
+A modern React application for finding the best recipes with the help of Google Gemini AI.
 
 ## 🚀 Features
 
-- **Moderne React-Architektur** mit Vite
-- **Google Gemini AI Integration** für Rezepte
-- **Responsive Design** für alle Geräte
-- **Schöne UI** mit modernem CSS
-- **Component-basierte Architektur**
-- **State Management** mit React Hooks
+- **Modern React Architecture** with Vite
+- **Google Gemini AI Integration** for recipes
+- **Responsive Design** for all devices
+- **Beautiful UI** with modern CSS
+- **Component-based Architecture**
+- **State Management** with React Hooks
 
 ## 🛠️ Installation
 
-1. **Repository klonen:**
+1. **Clone repository:**
    ```bash
    git clone <repository-url>
    cd mein-lern-projekt
    ```
 
-2. **Dependencies installieren:**
+2. **Install dependencies:**
    ```bash
    npm install
    ```
 
-3. **Google Gemini API Key einrichten:**
-   - Gehen Sie zu [Google AI Studio](https://makersuite.google.com/app/apikey)
-   - Erstellen Sie einen neuen API Key
-   - Öffnen Sie die `.env` Datei im Projektverzeichnis
-   - Ersetzen Sie `your_google_gemini_api_key_here` mit Ihrem echten API Key:
+3. **Set up Google Gemini API Key:**
+   - Go to [Google AI Studio](https://makersuite.google.com/app/apikey)
+   - Create a new API Key
+   - Open the `.env` file in the project directory
+   - Replace `your_google_gemini_api_key_here` with your real API Key:
      ```
      VITE_GEMINI_API_KEY=AIzaSyBxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
      ```
 
-4. **Development Server starten:**
+4. **Start development server:**
    ```bash
    npm run dev
    ```
 
-## 📋 Verwendung
+## 📋 Usage
 
-1. **Öffnen Sie die App** in Ihrem Browser
-2. **Geben Sie ein Essen ein** (z.B. "Schokoladenkuchen", "Pasta", "Schnitzel")
-3. **Klicken Sie auf "Rezepte finden"**
-4. **Warten Sie** während die AI die besten Rezepte sucht
-5. **Durchsuchen Sie** die 10 besten Rezepte mit Zutaten und Anweisungen
+1. **Open the app** in your browser
+2. **Enter a food item** (e.g., "chocolate cake", "pasta", "schnitzel")
+3. **Click on "Find Recipes"**
+4. **Wait** while the AI searches for the best recipes
+5. **Browse** the 10 best recipes with ingredients and instructions
 
-## 🏗️ Projektstruktur
+## 🏗️ Project Structure
 
 ```
 src/
 ├── components/
-│   ├── Header.jsx          # Header-Komponente
-│   ├── Header.css          # Header-Styling
-│   ├── Footer.jsx          # Footer-Komponente
-│   ├── Footer.css          # Footer-Styling
-│   ├── RecipeForm.jsx      # Rezept-Formular
-│   └── RecipeForm.css      # Rezept-Styling
+│   ├── Header.jsx          # Header component
+│   ├── Header.css          # Header styling
+│   ├── Footer.jsx          # Footer component
+│   ├── Footer.css          # Footer styling
+│   ├── RecipeForm.jsx      # Recipe form
+│   └── RecipeForm.css      # Recipe styling
 ├── services/
-│   └── geminiService.js    # Google Gemini AI Service
-├── App.jsx                 # Hauptanwendung
-├── App.css                 # Haupt-Styling
-├── index.css               # Globale Styles
-└── main.jsx                # App Entry Point
+│   └── geminiService.js    # Google Gemini AI service
+├── App.jsx                 # Main application
+├── App.css                 # Main styling
+├── index.css               # Global styles
+└── main.jsx                # App entry point
 ```
 
-## 🔧 Technologien
+## 🔧 Technologies
 
 - **React 18** - UI Framework
 - **Vite** - Build Tool
-- **Google Gemini AI** - AI für Rezepte
-- **CSS3** - Styling mit Flexbox & Grid
-- **JavaScript ES6+** - Moderne Sprache Features
+- **Google Gemini AI** - AI for recipes
+- **CSS3** - Styling with Flexbox & Grid
+- **JavaScript ES6+** - Modern language features
 
-## 🎯 Lernziele
+## 🎯 Learning Objectives
 
-Diese App demonstriert:
-- ✅ React Komponenten erstellen
-- ✅ State Management mit useState
-- ✅ API Integration mit externen Services
-- ✅ Async/Await für API Calls
-- ✅ Error Handling und Loading States
-- ✅ Responsive Design
-- ✅ Modern CSS mit Animationen
-- ✅ Component-basierte Architektur
+This app demonstrates:
+- ✅ Creating React components
+- ✅ State management with useState
+- ✅ API integration with external services
+- ✅ Async/Await for API calls
+- ✅ Error handling and loading states
+- ✅ Responsive design
+- ✅ Modern CSS with animations
+- ✅ Component-based architecture
 
-## 🚨 Wichtige Hinweise
+## 🚨 Important Notes
 
-- **API Key Sicherheit:** Teilen Sie niemals Ihren API Key öffentlich
-- **Limits:** Google Gemini AI hat usage limits
-- **Internetverbindung:** Benötigt Internet für AI API Calls
-- **Browser Support:** Moderne Browser (Chrome, Firefox, Safari, Edge)
+- **API Key Security:** Never share your API key publicly
+- **Limits:** Google Gemini AI has usage limits
+- **Internet Connection:** Requires internet for AI API calls
+- **Browser Support:** Modern browsers (Chrome, Firefox, Safari, Edge)
 
 ## 🛠️ Development
 
@@ -105,25 +105,25 @@ npm run build
 npm run preview
 ```
 
-## 📖 Weitere Schritte
+## 📖 Next Steps
 
-- Testen Sie verschiedene Essenstypen
-- Erweitern Sie das UI
-- Fügen Sie mehr AI Features hinzu
-- Implementieren Sie Rezept-Favoriten
-- Integrieren Sie eine Datenbank
+- Test different food types
+- Extend the UI
+- Add more AI features
+- Implement recipe favorites
+- Integrate a database
 
-## 🐛 Fehlerbehebung
+## 🐛 Troubleshooting
 
-**Problem:** "API Key fehlt" Fehler
-**Lösung:** Stellen Sie sicher, dass Sie einen gültigen API Key in `.env` haben
+**Problem:** "API Key missing" error
+**Solution:** Make sure you have a valid API key in `.env`
 
-**Problem:** "Keine Rezepte gefunden"
-**Lösung:** Versuchen Sie es mit einem anderen Essen-Namen
+**Problem:** "No recipes found"
+**Solution:** Try with a different food name
 
-**Problem:** Langsame Antworten
-**Lösung:** Dies ist normal, da AI-Generierung Zeit braucht
+**Problem:** Slow responses
+**Solution:** This is normal as AI generation takes time
 
-## 📝 Lizenz
+## 📝 License
 
-MIT License - Siehe LICENSE Datei für Details.
+MIT License - See LICENSE file for details.
