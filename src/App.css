@@ -1,0 +1,92 @@
+/* 
+=== APP STYLES - LERNZWECKE ===
+
+Diese CSS-Datei zeigt:
+1. Flexbox für Vollbild-Layout
+2. Modern Layout mit Header, Main, Footer
+3. Responsive Design
+4. CSS Custom Properties
+5. Moderne Animationen
+*/
+
+/* CSS Custom Properties werden aus index.css importiert */
+
+/* App Container - Vollbild Layout */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Hauptinhalt Bereich */
+.main-content {
+  flex: 1; /* Nimmt verfügbaren Platz zwischen Header und Footer */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Content Container */
+.content-container {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Entfernte veraltete Styles für Logo, Counter, etc. */
+
+/* Main Feature - Recipe Form */
+.main-feature {
+  width: 100%;
+  margin: 3rem 0;
+  padding: 0;
+}
+
+/* Entfernte veraltete Demo-Section, Features und Additional Content Styles */
+
+/* 
+=== RESPONSIVE DESIGN ===
+*/
+
+/* Tablet */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 30px 15px;
+  }
+  
+  .content-container {
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .main-content {
+    padding: 20px 10px;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #1a1a1a;
+    --text-color: rgba(255, 255, 255, 0.87);
+    --card-bg: #2a2a2a;
+    --border-color: #3a3a3a;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .main-content {
+    padding: 20px;
+  }
+}

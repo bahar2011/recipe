@@ -1,0 +1,226 @@
+/* 
+=== HEADER STYLES - LERNZWECKE ===
+
+Diese CSS-Datei zeigt verschiedene moderne CSS-Konzepte:
+1. Flexbox für Layout
+2. CSS Custom Properties (Variablen)
+3. Responsive Design
+4. Hover-Effekte
+5. Moderne Selektoren
+*/
+
+/* CSS Custom Properties werden aus index.css importiert */
+
+/* Hauptcontainer des Headers */
+.header {
+  background-color: var(--bg-color);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  position: sticky; /* Header bleibt oben beim Scrollen */
+  top: 0;
+  z-index: 1000; /* Überlagert andere Inhalte */
+  width: 100%;
+}
+
+/* Container für den Header-Inhalt */
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between; /* Platz zwischen Logo und Navigation */
+  align-items: center;
+  height: 70px;
+  position: relative; /* Für Mobile Menu Positioning */
+}
+
+/* Logo Bereich */
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-color);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+  animation: rotate 2s linear infinite; /* Rotiert kontinuierlich */
+}
+
+/* Animation für das Logo-Icon */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Navigation Styling */
+.navigation {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem; /* Abstand zwischen Navigation-Items */
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease; /* Sanfte Übergänge */
+  position: relative;
+}
+
+/* Hover-Effekt für Navigation-Links */
+.nav-link:hover {
+  color: var(--primary-color);
+  background-color: rgba(100, 108, 255, 0.1);
+  transform: translateY(-2px); /* Leichter Lift-Effekt */
+}
+
+/* Aktiver Navigation-Link */
+.nav-link.active {
+  color: var(--primary-color);
+  background-color: rgba(100, 108, 255, 0.1);
+  font-weight: 600;
+}
+
+/* Mobile Menu Button (versteckt auf Desktop) */
+.mobile-menu-btn {
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  gap: 4px;
+}
+
+.hamburger-line {
+  width: 25px;
+  height: 3px;
+  background-color: var(--text-color);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* 
+=== RESPONSIVE DESIGN ===
+Mobile-First Approach: Standard Styles sind für Mobile,
+dann Media Queries für größere Bildschirme
+*/
+
+/* Tablet und kleinere Screens */
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 15px;
+  }
+  
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-color);
+    border-top: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    z-index: 999;
+  }
+  
+  .navigation.mobile-open {
+    display: block;
+  }
+  
+  .nav-list {
+    flex-direction: column;
+    gap: 0;
+    padding: 1rem 0;
+  }
+  
+  .nav-link {
+    display: block;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .nav-link:last-child {
+    border-bottom: none;
+  }
+  
+  .mobile-menu-btn {
+    display: flex;
+  }
+  
+  .logo {
+    font-size: 1.3rem;
+  }
+  
+  .logo-icon {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .header-container {
+    height: 60px;
+    padding: 0 10px;
+  }
+  
+  .logo {
+    font-size: 1.1rem;
+  }
+  
+  .logo-icon {
+    font-size: 1.3rem;
+  }
+}
+
+/* Hover-Effekt für Mobile Menu Button */
+.mobile-menu-btn:hover .hamburger-line {
+  background-color: var(--primary-color);
+}
+
+/* Mobile Menu Button Animation */
+.mobile-menu-btn.open .hamburger-line:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.mobile-menu-btn.open .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.mobile-menu-btn.open .hamburger-line:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Accessibility: Focus-Styling für Tastaturnavigation */
+.nav-link:focus,
+.mobile-menu-btn:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+} 
