@@ -30,7 +30,7 @@ A modern React application for finding the best recipes with the help of Google 
    - Open the `.env` file in the project directory
    - Replace `your_google_gemini_api_key_here` with your real API Key:
      ```
-     VITE_GEMINI_API_KEY=AIzaSyBxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+     VITE_GEMINI_API_KEY=***
      ```
 
 4. **Start development server:**
